@@ -11,8 +11,25 @@
 - (주강민, 김성준) 참고 문서 : 템플릿 (2인)
 
 **2. PR Template**
+~~~
+## PR Type
+- [ ]  환경설정을 변경했어요
+- [ ]  문서 내용을 변경했어요
+- [ ]  새로운 기능을 추가했어요
+- [ ]  코드를 업데이트 했어요
+- [ ]  버그를 수정했어요
+- [ ]  기타 사항을 설명해주세요
 
-![image](https://github.com/SiSt-ProjectTeam/CultureCenter/assets/141481323/6f763128-1e6c-48c1-85f3-fdb4f7335c94)
+## Related Issues
+관련 이슈 ( 해당 PR merge시 종료될 이슈는 close 붙이기 )
+
+## What does this PR do?
+- content1
+- content2
+
+## ETC
+~~~
+
 
 **3. 참고사항**
 

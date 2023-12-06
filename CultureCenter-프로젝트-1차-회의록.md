@@ -41,3 +41,8 @@
 - <%=contextPath> 대신 /resources 사용<br>
 - 각자 dev_이니셜로 브랜치 만들기<br>
 - PR 요청 시 dev_이니셜 -> develop으로 올리기<br>
+- 컨트롤러 실행 여부 확인을 위해 로그 꼭 남기기
+~~~
+@Log4j
+log.info("> /idCheck...GET - Ajax");
+~~~

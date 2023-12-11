@@ -34,6 +34,7 @@
 
 **3. 개선사항**
 - 로그인/로그아웃 기능 빠른 시일 내에 구현
+- 공통된 에러 발생 시 에러 페이지 구현(https://github.com/SiSt-ProjectTeam/CultureCenter/issues/84)
 
 <br>
 

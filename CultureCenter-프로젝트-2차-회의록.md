@@ -25,10 +25,10 @@
 
 |이름|이슈 내용|참조|
 |:---:|:---|:---|
-|유희진|ajax 인코딩, 페이징처리, 변수명 오류 이슈 공유|https://github.com/SiSt-ProjectTeam/CultureCenter/issues/11 <br>https://github.com/SiSt-ProjectTeam/CultureCenter/issues/12|
+|유희진|ajax 인코딩, 페이징처리, 변수명 오류 이슈 공유|https://github.com/SiSt-ProjectTeam/CultureCenter/issues/11<br>https://github.com/SiSt-ProjectTeam/CultureCenter/issues/12|
 |박정호|paramAjax 함수 ajax 인코딩 수정|
 |김성준|새로운 보안 프로그램과 기존 보안 프로그램의 충돌 발생|
-|이경서|tiles.xml "*.*.*.*" 매핑 타입 추가, getboolean() 등 get + datatype() 오류 발생 → DB랑 DTO 데이터형 일치하는지 확인|
+|이경서|tiles.xml "\*.\*.\*.\*" 매핑 타입 추가,<br>getboolean() 등 get + datatype() 오류 발생 → DB랑 DTO 데이터형 일치하는지 확인|
 
 <br>
 

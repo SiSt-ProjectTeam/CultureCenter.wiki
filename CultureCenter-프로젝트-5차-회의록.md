@@ -28,7 +28,7 @@
 <br>
 
 **3. 개선사항**
-- 회원 db id unique 추가
+- 회원 DB id unique 추가
 - 생년월일 추가
 
 <br>

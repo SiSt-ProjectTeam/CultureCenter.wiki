@@ -5,4 +5,5 @@
    <li><a href="https://github.com/SiSt-ProjectTeam/CultureCenter/wiki/CultureCenter-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-2%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D">2023-12-11 회의</li>
    <li><a href="https://github.com/SiSt-ProjectTeam/CultureCenter/wiki/CultureCenter-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-3%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D">2023-12-14 회의</li>
    <li><a href="https://github.com/SiSt-ProjectTeam/CultureCenter/wiki/CultureCenter-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-4%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D">2023-12-18 회의</li>
+   <li><a href="https://github.com/SiSt-ProjectTeam/CultureCenter/wiki/CultureCenter-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-5%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D">2023-12-21 회의</li>
  </ul>

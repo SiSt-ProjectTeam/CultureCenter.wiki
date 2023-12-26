@@ -6,7 +6,7 @@
    3. 테이블 명세서
    4. ERD (논리적 모델링)
    5. DDL, Dump
-   6. API 명세서
+   6. <a href="https://github.com/SiSt-ProjectTeam/CultureCenter/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C">API 명세서</a>
    7. 시연영상
 
 ## 참고 문서

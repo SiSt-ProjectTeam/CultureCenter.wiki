@@ -5,7 +5,7 @@
    2. ERD (개념적 모델링)
    3. <a href= "https://github.com/SiSt-ProjectTeam/CultureCenter/wiki/%ED%85%8C%EC%9D%B4%EB%B8%94-%EB%AA%85%EC%84%B8%EC%84%9C">테이블 명세서</a>
    4. ERD (논리적 모델링)
-   5. 오라클 Dump
+   5. <a href="https://github.com/SiSt-ProjectTeam/CultureCenter/wiki/dump-%ED%8C%8C%EC%9D%BC">오라클 Dump
    6. <a href="https://github.com/SiSt-ProjectTeam/CultureCenter/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C">API 명세서</a>
    7. 시연영상
 

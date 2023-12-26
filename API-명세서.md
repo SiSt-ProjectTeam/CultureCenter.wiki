@@ -5,7 +5,6 @@
 
 <br>
 
-
 > ### **테이블**
 ![image](https://github.com/SiSt-ProjectTeam/CultureCenter/assets/72718413/31cdbd3d-1947-4661-8457-3879216df461)
 ![image](https://github.com/SiSt-ProjectTeam/CultureCenter/assets/72718413/a60e302d-1077-460c-88aa-261f463b96dc)

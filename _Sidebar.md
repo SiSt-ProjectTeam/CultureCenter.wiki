@@ -7,7 +7,7 @@
    4. ERD (논리적 모델링)
    5. <a href="https://github.com/SiSt-ProjectTeam/CultureCenter/wiki/dump-%ED%8C%8C%EC%9D%BC">오라클 Dump
    6. <a href="https://github.com/SiSt-ProjectTeam/CultureCenter/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C">API 명세서</a>
-   7. 시연영상
+   7. <a href="https://github.com/SiSt-ProjectTeam/CultureCenter/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%8B%9C%EC%97%B0%EC%98%81%EC%83%81">시연영상
 
 ## 참고 문서
    1. 오픈API

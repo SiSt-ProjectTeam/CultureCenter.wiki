@@ -2,7 +2,7 @@
 
 ## 프로젝트 문서
    1. 요구사항명세서
-   2. <a href= "https://github.com/SiSt-ProjectTeam/CultureCenter/wiki/ERD(%EA%B0%9C%EB%85%90%EC%A0%81-%EB%AA%A8%EB%8D%B8%EB%A7%81)>"ERD (개념적 모델링)</a>
+   2. <a href= "https://github.com/SiSt-ProjectTeam/CultureCenter/wiki/ERD-%EA%B0%9C%EB%85%90%EC%A0%81-%EB%AA%A8%EB%8D%B8%EB%A7%81>"ERD (개념적 모델링)</a>
    3. <a href= "https://github.com/SiSt-ProjectTeam/CultureCenter/wiki/%ED%85%8C%EC%9D%B4%EB%B8%94-%EB%AA%85%EC%84%B8%EC%84%9C">테이블 명세서</a>
    4. ERD (논리적 모델링)
    5. <a href="https://github.com/SiSt-ProjectTeam/CultureCenter/wiki/dump-%ED%8C%8C%EC%9D%BC">오라클 Dump

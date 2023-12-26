@@ -3,7 +3,7 @@
 ## 프로젝트 문서
    1. 요구사항명세서
    2. ERD (개념적 모델링)
-   3. 테이블 명세서
+   3. <a href= "https://github.com/SiSt-ProjectTeam/CultureCenter/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%85%EC%84%B8%EC%84%9C">테이블 명세서</a>
    4. ERD (논리적 모델링)
    5. DDL, Dump
    6. <a href="https://github.com/SiSt-ProjectTeam/CultureCenter/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C">API 명세서</a>

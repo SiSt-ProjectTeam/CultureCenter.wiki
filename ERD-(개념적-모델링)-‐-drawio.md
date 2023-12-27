@@ -1,5 +1,6 @@
 ## ▶ 전체구조
-![개념적 모델링](https://github.com/SiSt-ProjectTeam/CultureCenter/assets/149575203/b782e48f-b145-4eb7-99dc-2d6275bc70f8)
+![개념적 모델링](https://github.com/SiSt-ProjectTeam/CultureCenter/assets/141481323/ce4c6661-44d7-44bc-b3af-ba7f9f8e479d)
+
 
 ## ▶ 세부구조
 

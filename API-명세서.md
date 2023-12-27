@@ -6,9 +6,9 @@
 <br>
 
 > ### **테이블**
-![image](https://github.com/SiSt-ProjectTeam/CultureCenter/assets/72718413/31cdbd3d-1947-4661-8457-3879216df461)
-![image](https://github.com/SiSt-ProjectTeam/CultureCenter/assets/72718413/a60e302d-1077-460c-88aa-261f463b96dc)
-![image](https://github.com/SiSt-ProjectTeam/CultureCenter/assets/72718413/30de1cf5-add6-4411-ad7d-cbac366e0132)
-![image](https://github.com/SiSt-ProjectTeam/CultureCenter/assets/72718413/7023ae04-25c3-4057-9558-a25c94c9dafc)
-![image](https://github.com/SiSt-ProjectTeam/CultureCenter/assets/72718413/e0a658e2-bff2-4b2b-993e-71be497e25d2)
-![image](https://github.com/SiSt-ProjectTeam/CultureCenter/assets/72718413/1a37d0b7-1453-4add-967a-c17632626bd2)
+![image](https://github.com/SiSt-ProjectTeam/CultureCenter/assets/72718413/510fef34-c062-4e54-ac82-1c620c7ff7f8)
+![image](https://github.com/SiSt-ProjectTeam/CultureCenter/assets/72718413/5a2f6acc-4b1c-460b-bcdb-f2fd1d69c71f)
+![image](https://github.com/SiSt-ProjectTeam/CultureCenter/assets/72718413/77cf520e-0027-45a5-b44d-6c7725a7e28b)
+![image](https://github.com/SiSt-ProjectTeam/CultureCenter/assets/72718413/fcfe47ab-5bcc-4679-b2d5-3059f197fc65)
+![image](https://github.com/SiSt-ProjectTeam/CultureCenter/assets/72718413/a41105c4-574c-47ff-81bc-598c74cfbf89)
+![image](https://github.com/SiSt-ProjectTeam/CultureCenter/assets/72718413/7ab0254f-b151-4ac8-b078-311c93b27e31)

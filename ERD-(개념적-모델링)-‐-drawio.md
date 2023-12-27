@@ -1,17 +1,17 @@
 ## ▶ 전체구조
-![개념적 모델링](https://github.com/SiSt-ProjectTeam/CultureCenter/assets/141481323/ce4c6661-44d7-44bc-b3af-ba7f9f8e479d)
+![개념적 모델링](https://github.com/SiSt-ProjectTeam/CultureCenter/assets/149575203/467f8a74-49ef-4ef3-bc23-7325bae728dd)
 
 <br>
 
 ## ▶ 세부구조
 
 ### - 강좌 부분
-![개념적 모델링 강좌](https://github.com/SiSt-ProjectTeam/CultureCenter/assets/149575203/174a5a55-a5f0-4a13-a853-438262e6e0db)
+![개념적 모델링 강좌](https://github.com/SiSt-ProjectTeam/CultureCenter/assets/149575203/a1064cc0-9ca8-44b8-8f46-cd699469ed51)
 
 <br>
 
 ### - 주문 부분
-![개념적 모델링 주문](https://github.com/SiSt-ProjectTeam/CultureCenter/assets/149575203/0b088b90-791a-440c-92af-a4867ba02246)
+![개념적 모델링 주문](https://github.com/SiSt-ProjectTeam/CultureCenter/assets/149575203/0a22abc4-ecae-4ef3-bd9f-90248f9a4cdc)
 
 <br>
 

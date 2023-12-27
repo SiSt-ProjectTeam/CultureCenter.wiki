@@ -1,4 +1,4 @@
-![image](https://github.com/SiSt-ProjectTeam/CultureCenter/assets/72718413/eab0fd09-9b5b-47a1-86c1-6a688366ed51)
+![image](https://github.com/SiSt-ProjectTeam/CultureCenter/assets/72718413/2ba7780f-30d6-4848-99b3-dc9da2b7191b)
 
 > ### **기본사항**
 ![image](https://github.com/SiSt-ProjectTeam/CultureCenter/assets/72718413/8decd42c-0688-4065-adc2-62f9c3a4b648)

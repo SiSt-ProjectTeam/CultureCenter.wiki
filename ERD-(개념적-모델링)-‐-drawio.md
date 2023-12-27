@@ -17,4 +17,5 @@
 
 
 ### - 강사 부분
-![개념적 모델링 강사](https://github.com/SiSt-ProjectTeam/CultureCenter/assets/149575203/6a6b75b8-5fce-43b9-8d03-264b4111f4ce)
+![개념적 모델링 강사](https://github.com/SiSt-ProjectTeam/CultureCenter/assets/141481323/3c90f935-15fb-42af-a162-421f1a021ad2)
+

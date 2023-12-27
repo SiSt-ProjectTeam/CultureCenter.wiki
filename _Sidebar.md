@@ -1,7 +1,7 @@
 ## <a href="https://github.com/SiSt-ProjectTeam/CultureCenter.wiki.git">🏠 Home
 
 ## 프로젝트 문서
-   1. 요구사항명세서
+   1. <a href= "https://github.com/SiSt-ProjectTeam/CultureCenter/wiki/ERD-(%EA%B0%9C%EB%85%90%EC%A0%81-%EB%AA%A8%EB%8D%B8%EB%A7%81)-%E2%80%90-drawio">요구사항명세서</a>
    2. <a href= "https://github.com/SiSt-ProjectTeam/CultureCenter/wiki/ERD-(%EA%B0%9C%EB%85%90%EC%A0%81-%EB%AA%A8%EB%8D%B8%EB%A7%81)-%E2%80%90-drawio">ERD (개념적 모델링)</a>
    3. <a href= "https://github.com/SiSt-ProjectTeam/CultureCenter/wiki/%ED%85%8C%EC%9D%B4%EB%B8%94-%EB%AA%85%EC%84%B8%EC%84%9C">테이블 명세서</a>
    4. <a href ="https://github.com/SiSt-ProjectTeam/CultureCenter/wiki/ERD-(%EB%85%BC%EB%A6%AC%EC%A0%81-%EB%AA%A8%EB%8D%B8%EB%A7%81)#-%EC%A0%84%EC%B2%B4%EA%B5%AC%EC%A1%B0"> ERD (논리적 모델링) </a>
